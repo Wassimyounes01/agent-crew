@@ -2,9 +2,21 @@
 
 # Agent Crew
 
-**Catch an outdated answer before it reaches a reader.** Two local model calls work in parallel. One extracts facts while another writes a draft. A third call checks the draft against each requirement and the original lines.
+**Catch an outdated answer before it reaches a reader.** One local AI worker collects facts while another writes. A third checks the draft against the source and your requirements.
 
 **[Download ZIP](../../releases/download/v1.0.0/agent-crew-1.0.0.zip)** &nbsp; · &nbsp; [SHA-256](../../releases/download/v1.0.0/SHA256SUMS.txt) &nbsp; · &nbsp; [Release notes](../../releases/tag/v1.0.0)
+
+## Did the draft use the latest correction?
+
+A concert update moves the entrance to Gate B but leaves ticket pickup at Gate A. Give the crew both announcements and require it to check both locations. A draft that sends everyone to B should come back for correction. A passing draft still goes to a person for a final look.
+
+- **Change notices** — Check revised dates and unchanged exceptions together so a correction does not erase a still-valid instruction.
+- **Product summaries** — Ask the reviewer to account for every required specification and point back to the lines that support it.
+
+> [!TIP]
+> Run `python demo.py`. In [the example brief](example.json), notice why the same desk can be wrong for deliveries and right for returns.
+
+The demo replays fixed answers. A live run needs a compatible local model server. Three model calls can still share the same mistake.
 
 ## Try the review in 30 seconds
 
