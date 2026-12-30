@@ -18,6 +18,18 @@ A concert update moves the entrance to Gate B but leaves ticket pickup at Gate A
 
 The demo replays fixed answers. A live run needs a compatible local model server. Three model calls can still share the same mistake.
 
+## Does a day pass include the evening class?
+
+Ask a chat assistant to write a friendly FAQ from a price sheet and the phrase “all classes included” can sound convincing. It takes a second read to spot the exception in a footnote.
+
+**Worked example** — Give the crew two lines. A day pass covers every daytime class. Evening pottery requires a separate ticket. Ask for a one-sentence answer and require both the included sessions and the exception. Have the reviewer check the draft against the original lines. “Yes, every session is included” should fail that review.
+
+**What you gain** — You can inspect the evidence behind each requirement before posting. A passing candidate still waits for your approval.
+
+**When to keep it simple** — For a single clear price, reading the line yourself may be quicker than three model calls.
+
+[Compare related tools](../../../genesis-suite/blob/codex/initial-release/TOOLS.md) · [Test against your current workflow](../../../genesis-suite/blob/codex/initial-release/WORKFLOWS.md)
+
 ## Try the review in 30 seconds
 
 Use Python 3.10 or newer. The demo uses fixed responses and a temporary folder. No network, packages or model required.
