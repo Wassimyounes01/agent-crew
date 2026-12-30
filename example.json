@@ -1,0 +1,9 @@
+{
+  "action": "run",
+  "objective": "Report the confirmed delivery desk and carton count in one line.",
+  "material": "Provisional desk A3.\nCorrection accepted. Desk B7.\n12 cartons.\nReturn route A3.",
+  "checks": [
+    "Use the approved desk instead of the return route.",
+    "Preserve the carton count."
+  ]
+}
